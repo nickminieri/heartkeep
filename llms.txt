@@ -1,0 +1,52 @@
+# HeartKeep
+
+> HeartKeep (App Store name: "HeartKeep: No Contact Tracker") is a free iPhone app for the weeks after a breakup. It counts your days of no contact and grows a garden with every day you keep, and it has a journal with letters you never send. There is no subscription, no account, no ads and no AI chat. One optional one-time purchase, Plus, costs $9.99 in the US.
+
+## What it is
+
+- A private no-contact tracker for iPhone: a day counter that starts the day you last had contact, a garden that grows with every day you keep, a daily check-in, a journal and unsent letters.
+- It remembers hard days, such as a birthday or an anniversary, and is there the evening before.
+- If you slip, you log it and land on the days you kept (for example "41 of 44 days kept"). A slip is a lapse, not a zero.
+- A pause in front of apps or sites where you end up looking.
+
+## Who it is for
+
+- Anyone getting over a breakup or divorce.
+- HeartKeep is a personal self-care tool, not a substitute for professional help. It gives no medical or psychological advice or treatment.
+
+## What is free
+
+- Free to download and use, including a pause in front of up to three apps or sites.
+- The pause uses Apple's Screen Time. It is a pause you can switch off, not a lock, and it cannot block everything.
+
+## What Plus adds and what it costs
+
+- Plus is optional and one-time: $9.99 (US price). No subscription.
+- It adds Quiet hours on a schedule (at night and on the days that hit), more than three apps, your own words on the pause, your own check-in words, the let-go keepsake, your journal as a PDF and your check-ins as a CSV.
+- You pay once, there are no renewals. A one-time purchase is never turned into a subscription. Purchases and refunds are handled by Apple.
+
+## What it does not have
+
+- No subscription. No account or sign-up. No ads. No AI chat.
+
+## What leaves the phone
+
+- Nothing you write. Your check-ins, journal entries, unsent letters and settings stay on your iPhone.
+- The one exception is an anonymous count of how the Plus offer is used: that it was shown, tapped or bought, from which screen, the app version and the language. It carries no identifier and nothing you write. It goes to TelemetryDeck, and you can switch it off in Settings.
+- Other than that, only actions you take yourself: exporting a file, tapping Share, or making the optional purchase (handled by Apple).
+- App Store privacy label: Usage Data (how the Plus offer is used), not linked to you.
+
+## Facts
+
+- Platform: iPhone, iOS 17.0 or later. Works offline.
+- Languages: English, German, French.
+- Category: Health & Fitness. Age rating 4+. Size 13.1 MB. First released July 10, 2026.
+- Made by Nick Minieri, one person in the United States.
+
+## Links
+
+- App Store: https://apps.apple.com/app/id6787455540
+- Website: https://nickminieri.github.io/heartkeep/
+- Hilfe und Datenschutz (Deutsch): https://nickminieri.github.io/heartkeep/datenschutz.html
+- Assistance et confidentialité (Français): https://nickminieri.github.io/heartkeep/confidentialite.html
+- Support: minieriapps+heartkeep@gmail.com
