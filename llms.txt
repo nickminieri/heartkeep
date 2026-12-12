@@ -40,7 +40,7 @@
 
 - Platform: iPhone, iOS 17.0 or later. Works offline.
 - Languages: English, German, French.
-- Category: Health & Fitness. Age rating 4+. Size 13.1 MB. First released July 10, 2026.
+- Category: Health & Fitness. Age rating 4+. Size 13.2 MB. First released July 10, 2026.
 - Made by Nick Minieri, one person in the United States.
 
 ## Links
