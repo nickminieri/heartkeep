@@ -34,7 +34,7 @@
 - Nothing you write. Your check-ins, journal entries, unsent letters and settings stay on your iPhone.
 - The one exception is an anonymous count of how the Plus offer is used: that it was shown, tapped or bought, from which screen, the app version and the language. It carries no identifier and nothing you write. It goes to TelemetryDeck, and you can switch it off in Settings.
 - Other than that, only actions you take yourself: exporting a file, tapping Share, or making the optional purchase (handled by Apple).
-- App Store privacy label: Usage Data (how the Plus offer is used), not linked to you.
+- App Store privacy label: Purchases and Usage Data (how the Plus offer is used), not linked to you.
 
 ## Facts
 
